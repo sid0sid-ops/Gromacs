@@ -3,7 +3,12 @@
 Interactive, zero-hardcoding GROMACS 2025/2026+ Jupyter Notebook implementing Justin Lemkul's updated **Lysozyme in Water (`1AKI`)** benchmark workflow for **Kaggle (`GPU T4 x2`)** and **Google Colab**.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sid0sid-ops/Gromacs/blob/main/01_lysozyme_in_water/gromacs_protein_water.ipynb)
+[![Colab Fast ps Edition](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sid0sid-ops/Gromacs/blob/main/01_lysozyme_in_water/gromacs_protein_water_colab.ipynb) · *Google Colab Fast Edition (`ps` scale, ~5 min on T4 GPU)*
 [![Kaggle GPU T4 Ready](https://img.shields.io/badge/Kaggle-GPU_T4_x2-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/sid0sid/gromacs-protein-in-water-md)
+
+### Notebook Files
+- [`gromacs_protein_water.ipynb`](gromacs_protein_water.ipynb) — Full **10 ns Benchmark Edition** (`100 ps` NVT / `500 ps` NPT / `10 ns` MD).
+- [`gromacs_protein_water_colab.ipynb`](gromacs_protein_water_colab.ipynb) — **Google Colab Fast Edition** (`ps` scale defaults: `10 ps` NVT / `10 ps` NPT / `20 ps` MD, T4 GPU metadata pre-configured).
 
 ## Scientific Protocol & Features
 

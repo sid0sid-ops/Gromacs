@@ -3,7 +3,12 @@
 Interactive, zero-hardcoding GROMACS 2025/2026+ Jupyter Notebook implementing Justin Lemkul's updated **Protein–Ligand Complex (`3HTB` T4 Lysozyme L99A/M102Q + `JZ4`)** benchmark workflow, extended with **3 ligand parameterization modes** and **strict force-field guardrails** for **Kaggle (`GPU T4 x2`)** and **Google Colab**.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sid0sid-ops/Gromacs/blob/main/02_protein_ligand_complex/gromacs_protein_ligand.ipynb)
+[![Colab Fast ps Edition](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sid0sid-ops/Gromacs/blob/main/02_protein_ligand_complex/gromacs_protein_ligand_colab.ipynb) · *Google Colab Fast Edition (`ps` scale, ~5–8 min on T4 GPU)*
 [![Kaggle GPU T4 Ready](https://img.shields.io/badge/Kaggle-GPU_T4_x2-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/sid0sid/gromacs-protein-ligand-complex-md)
+
+### Notebook Files
+- [`gromacs_protein_ligand.ipynb`](gromacs_protein_ligand.ipynb) — Full **10 ns Benchmark Edition** (`100 ps` NVT / `500 ps` NPT / `10 ns` MD).
+- [`gromacs_protein_ligand_colab.ipynb`](gromacs_protein_ligand_colab.ipynb) — **Google Colab Fast Edition** (`ps` scale defaults: `10 ps` NVT / `10 ps` NPT / `20 ps` MD, T4 GPU metadata pre-configured).
 
 ## Key Capabilities
 
