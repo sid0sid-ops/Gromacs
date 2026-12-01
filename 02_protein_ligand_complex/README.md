@@ -4,7 +4,7 @@ Interactive, zero-hardcoding GROMACS 2025/2026+ Jupyter Notebook implementing Ju
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sid0sid-ops/Gromacs/blob/main/02_protein_ligand_complex/gromacs_protein_ligand.ipynb)
 [![Colab Fast ps Edition](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sid0sid-ops/Gromacs/blob/main/02_protein_ligand_complex/gromacs_protein_ligand_colab.ipynb) · *Google Colab Fast Edition (`ps` scale, ~5–8 min on T4 GPU)*
-[![Kaggle GPU T4 Ready](https://img.shields.io/badge/Kaggle-GPU_T4_x2-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/sid0sid/gromacs-protein-ligand-complex-md)
+[![Kaggle GPU T4 Ready](https://img.shields.io/badge/Kaggle-GPU_T4_x2-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/sid0sid/protein-ligand-complex-gromacs-md)
 
 ### Notebook Files
 - [`gromacs_protein_ligand.ipynb`](gromacs_protein_ligand.ipynb) — Full **10 ns Benchmark Edition** (`100 ps` NVT / `500 ps` NPT / `10 ns` MD).

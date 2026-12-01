@@ -4,7 +4,7 @@ Interactive, zero-hardcoding GROMACS 2025/2026+ Jupyter Notebook implementing Ju
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sid0sid-ops/Gromacs/blob/main/01_lysozyme_in_water/gromacs_protein_water.ipynb)
 [![Colab Fast ps Edition](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sid0sid-ops/Gromacs/blob/main/01_lysozyme_in_water/gromacs_protein_water_colab.ipynb) · *Google Colab Fast Edition (`ps` scale, ~5 min on T4 GPU)*
-[![Kaggle GPU T4 Ready](https://img.shields.io/badge/Kaggle-GPU_T4_x2-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/sid0sid/gromacs-protein-in-water-md)
+[![Kaggle GPU T4 Ready](https://img.shields.io/badge/Kaggle-GPU_T4_x2-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/sid0sid/lysozyme-in-water-gromacs-md)
 
 ### Notebook Files
 - [`gromacs_protein_water.ipynb`](gromacs_protein_water.ipynb) — Full **10 ns Benchmark Edition** (`100 ps` NVT / `500 ps` NPT / `10 ns` MD).
@@ -18,7 +18,7 @@ Interactive, zero-hardcoding GROMACS 2025/2026+ Jupyter Notebook implementing Ju
   - Box & Solvent: `cubic` box, `1.2 nm` padding, water-model matched solvent (`spc216.gro`, `tip4p.gro`, `tip5p.gro`).
   - Counter-Ions: `-neutral` (`NA`/`CL`, optional salt concentration), explicit `-maxwarn 0`.
   - EM (`em.mdp`): Steepest descent (`emtol = 1000.0`, `PME`, force-field-matched cutoffs).
-  - NVT (`nvt.mdp`): `100 ps`, `298 K`, `V-rescale`, `tc-grps = Protein Non-Protein`, `1 ps` energy sampling, `gen_seed = -1`.
+  - NVT (`nvt.mdp`): `100 ps`, `298 K`, `V-rescale`, `tc-grps = Protein Non-Protein`, `5 ps` energy sampling (`nstenergy = 2500`), `gen_seed = -1`.
   - NPT (`npt.mdp`): `500 ps`, `1.0 bar`, `C-rescale` (or `Parrinello-Rahman`), `refcoord_scaling = com`, `1 ps` sampling.
   - Production MD (`md.mdp`): `10 ns` (`md_0_10`, `.xtc` every `10 ps`, `.trr` off by default), GPU offload with automatic CPU fallback.
 - **Validation & 8-Module Analysis Suite:**
